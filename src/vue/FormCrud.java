@@ -43,7 +43,7 @@ public class FormCrud extends JFrame {
         searchPanel.add(okButton);
 
         topPanel.add(searchPanel, BorderLayout.EAST);
-
+        //ajout au conteneur
         add(topPanel, BorderLayout.NORTH);
 
         // Table
